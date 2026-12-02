@@ -105,7 +105,7 @@ Contains the main calculator module, arithmetic logic, registers, and finite sta
 
 ### `testbench_calculator.v`
 
-Contains the simulation testbench. It generates the clock signal, provides sample input values, and observes the calculator output.
+Contains the simulation testbench. It generates the clock signal, provides sample input values (15 × 3), checks that the output is 45, prints PASS or FAIL and ends the simulation.
 
 ## Running the Simulation
 
@@ -128,6 +128,12 @@ Run the simulation:
 
 ```bash
 vvp calculator_sim
+```
+
+Expected output:
+
+```text
+PASS: 15 * 3 = 45
 ```
 
 ## Technologies

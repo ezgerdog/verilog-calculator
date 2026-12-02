@@ -29,9 +29,14 @@ module tb_calculator();
         validIn = 0;
         dataIn = 0;
         @(posedge clk);
-        
-        
-        
+
+        // Sequence above: num1 = 15, op = 2 (multiply), operand = 3 -> expect 45
+        repeat (3) @(posedge clk);
+        if (ledOut == 8'd45)
+            $display("PASS: 15 * 3 = %0d", ledOut);
+        else
+            $display("FAIL: expected 45, got %0d", ledOut);
+        $finish;
     end
     
     
